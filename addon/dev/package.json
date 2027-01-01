@@ -18,11 +18,11 @@
   },
   "dependencies": {
     "@ha-spending/shared": "0.0.0",
-    "@hono/node-server": "2.1.5",
-    "hono": "4.13.14"
+    "@hono/node-server": "2.2.0",
+    "hono": "5.0.6"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
-    "tsx": "4.23.15"
+    "@types/node": "26.6.12",
+    "tsx": "4.23.18"
   }
 }
